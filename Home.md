@@ -1,1 +1,1 @@
-Hi! Welcome to my repository for EECS 113!
+Hello! Welcome to my EECS 113 repository.
